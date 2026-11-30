@@ -1,10 +1,10 @@
 /* Blue Shores — deck content. Text only; all styling lives in the Design Component. */
 (function () {
   function L(he, en) { return { he: he, en: en }; }
-  var HERO = "https://static.wixstatic.com/media/1691bd_71cbbd35377e4b3087de3394b0780299~mv2.png/v1/fit/w_1654,h_799,q_90,enc_avif,quality_auto/1691bd_71cbbd35377e4b3087de3394b0780299~mv2.png";
-  var K2 = "https://static.wixstatic.com/media/1691bd_4d75feadb096433d953708683ecc892b~mv2.png/v1/fit/w_1654,h_799,q_90,enc_avif,quality_auto/1691bd_4d75feadb096433d953708683ecc892b~mv2.png";
-  var K3 = "https://static.wixstatic.com/media/1691bd_5017aa72fe404831a91c75c5dbb40585~mv2.png/v1/fit/w_1654,h_799,q_90,enc_avif,quality_auto/1691bd_5017aa72fe404831a91c75c5dbb40585~mv2.png";
-  var K6 = "https://static.wixstatic.com/media/1691bd_c6d360bfb02744d39e604a79628c6052~mv2.png/v1/fit/w_1654,h_799,q_90,enc_avif,quality_auto/1691bd_c6d360bfb02744d39e604a79628c6052~mv2.png";
+  var HERO = "assets/hero.jpg";
+  var K2 = "assets/render-bridge.jpg";
+  var K3 = "assets/render-street.jpg";
+  var K6 = "assets/render-park.jpg";
 
   var SRC = [
     { h: L('עיריית הרצליה — מצגת הסכם הגג 2026', 'Herzliya Municipality — agreement deck 2026'), d: L('מקור רשמי · 14,100 יח"ד · 5 מיליארד ₪ · תשתיות', 'Official · 14,100 units · ₪5B · infrastructure'), u: "https://www.herzliya.muni.il/uploads/n/1774261436.8977.pdf", gov: true },
@@ -119,6 +119,7 @@
     {
       type: 'content',
       label: '04',
+      scrollHidden: true, /* removed from the scroll deck / website; slide mode still shows it */
       wide: true,
       pill: L('המיקום', 'The Location'),
       h: L('תשריט התוכנית והסביבה', 'The Plan Layout and its Surroundings'),
@@ -159,7 +160,37 @@
             { k: L('מס רכישה', 'Purchase tax'), d: L('חיסכון גדול על ידי תשלום מס רכישה רק בגין הקרקע ולא לפי שווי דירה סופית', 'A major saving — purchase tax is paid on the land alone, not on the value of a finished apartment') },
             { k: L('רווח יזמי', 'Developer profit'), d: L('חברי הקבוצה מאורגנים כיזם ולכן חוסכים את רווח היזם', 'Group members are organized as the developer, so the developer\'s profit is saved') },
             { k: L('פטור מהיטל השבחה', 'Betterment levy exemption'), d: L('פטור עד 140 מ"ר לדירת מגורים', 'Exemption up to 140 sqm for a residential apartment'), u: "https://www.gov.il/he/pages/bidguide?chapterIndex=8", ul: L('לנוסח החוק והתנאים ↗', 'Statute & conditions ↗') }
-          ] },
+          ],
+          /* side-by-side comparison — rendered by the scroll deck in place of the cards above */
+          compare: {
+            colA: L('קנייה של דירה חדשה מקבלן', 'Buying a new apartment from a developer'),
+            colB: L('חוף התכלת · הסכם שיתוף', 'Blue Shores · sharing agreement'),
+            ex: {
+              label: L('דוגמה להמחשה', 'Illustrative example'),
+              land: L('83 מ"ר קרקע', '83 sqm of land'), landV: L('1.2 מיליון ₪', '₪1.2M'),
+              apt: L('דירה של כ־125 מ"ר', 'An apartment of ~125 sqm'), aptV: L('6 מיליון ₪', '₪6M'),
+              mid: L('אותן זכויות', 'the same rights')
+            },
+            rows: [
+              { k: L('מע"מ 18%', 'VAT 18%'), aL: L('קבלן', 'From a developer'), bL: L('חוף התכלת', 'Blue Shores'), bv2: L('אין על הקרקע', 'None on the land'),
+                av: L('~915 אלף ₪', '~₪915K'), a: L('כלול במחיר הדירה (18% מתוך 6 מיליון ₪ כולל מע"מ)', 'Included in the apartment price (18% within ₪6M incl. VAT)'),
+                bv: L('אין מע"מ על הקרקע', 'No VAT on the land'), b: L('אין מע"מ על הקרקע ועל רווח היזם — מע"מ חל רק על שירותי הבנייה', 'No VAT on the land or on a developer margin — VAT applies only to construction services'), st: 'saved' },
+              { k: L('מס רכישה 6%', 'Purchase tax 6%'), aL: L('קבלן · משווי הדירה', 'Developer · on the apartment'), bL: L('חוף התכלת · משווי הקרקע', 'Blue Shores · on the land'),
+                av: L('~360 אלף ₪', '~₪360K'), a: L('6% משווי הדירה הגמורה (6 מיליון ₪)', '6% of the finished apartment\'s value (₪6M)'),
+                bv: L('~72 אלף ₪', '~₪72K'), b: L('6% משווי הקרקע בלבד (1.2 מיליון ₪) — חיסכון של כ־288 אלף ₪', '6% of the land value alone (₪1.2M) — a saving of ~₪288K'), st: 'saved' },
+              { k: L('רווח יזמי', 'Developer profit'), aL: L('קבלן · ~15% מהעלויות', 'Developer · ~15% of costs'), bL: L('חוף התכלת · הקבוצה היא היזם', 'Blue Shores · the group is the developer'),
+                av: L('~660 אלף ₪', '~₪660K'), a: L('מגולם במחיר הדירה — לפי רווח יזמי מקובל של כ־15% מהעלויות', 'Built into the apartment price — based on a customary developer profit of ~15% of costs'),
+                bv: L('0 ₪', '₪0'), b: L('נחסך — חברי הקבוצה הם היזם', 'Saved — the group members act as the developer'), st: 'saved' },
+              { k: L('היטל השבחה', 'Betterment levy'), aL: L('קבלן · מגולם במחיר', 'Developer · priced in'), av: L('~400–600 אלף ₪', '~₪400–600K'), bL: L('חוף התכלת · מגורים 4 שנים', 'Blue Shores · live there 4 years'), bv2: L('פטור עד 140 מ"ר', 'Exempt up to 140 sqm'),
+                a: L('משולם ע"י היזם ומגולם במחיר', 'Paid by the developer and priced in'),
+                b: L('פטור עד 140 מ"ר לדירה שבעליה גרים בה 4 שנים · משקיע שאינו מתגורר חייב בהיטל מלא', 'Exempt up to 140 sqm for an owner who lives in the apartment for 4 years · a non-resident investor pays the full levy'), st: 'cond', u: 'https://www.gov.il/he/pages/bidguide?chapterIndex=8', ul: L('לנוסח החוק והתנאים ↗', 'Statute & conditions ↗') }
+            ],
+            cards: true,
+            foot: L('דוגמה להמחשה בלבד, אינה הצעה או התחייבות לשווי. הסכומים מעוגלים. דירה חדשה נמכרת במחיר הכולל מע"מ; בהסכם השיתוף מע"מ חל רק על שירותי הבנייה. שיעור מס הרכישה על דירה תלוי במעמד הרוכש (6% לצורך ההמחשה). רווח יזמי לפי הנחה של כ־15% מעלויות הפרויקט. פטור היטל ההשבחה חל רק על בעלים המתגוררים בדירה 4 שנים — משקיע שאינו מתגורר חייב בהיטל מלא. עלויות הבנייה, הפיתוח והמימון אינן כלולות בהשוואה.', 'Illustrative example only — not an offer or a commitment on value. Amounts are rounded. New apartments are sold at a VAT-inclusive price; under the sharing agreement VAT applies only to construction services. Purchase tax on an apartment depends on the buyer\'s status (6% for illustration). Developer profit assumes ~15% of project costs. The betterment levy exemption applies only to owners who live in the apartment for 4 years — a non-resident investor pays the full levy. Construction, development and financing costs are not included in this comparison.'),
+            savedLabel: L('נחסך', 'Saved'),
+            condLabel: L('בתנאים', 'Conditional'),
+            costLabel: L('משולם', 'Paid')
+          } },
         { t: 'media', src: K6, cap: L('הדמיה: קייזר אדריכלים', 'Rendering: Kaiser Architects') }
       ]
     },
@@ -199,7 +230,7 @@
         ] },
         { t: 'p', x: L('משמעות ההסכם: המדינה נוטלת על עצמה את מימון הפיתוח והתשתיות מראש. מנגנון זה מאיץ את קצב ההתקדמות, וקרקע פרטית בתחום התכנית נהנית ממנו במישרין.', 'What the agreement means: the State takes on the funding of development and infrastructure up front. This mechanism accelerates progress, and private land within the plan benefits from it directly.') }
       ],
-      srclabel: L('מקורות רשמיים — עיריית הרצליה:', 'Official sources — Herzliya Municipality:'),
+      srclabel: L('מקורות:', 'Sources:'),
       srcs: [
         { t: L('עיריית הרצליה — מצגת הסכם הגג 2026', 'Herzliya Municipality — agreement deck 2026'), u: 'https://www.herzliya.muni.il/uploads/n/1774261436.8977.pdf', gov: true },
         { t: L('עיריית הרצליה — שאלות ותשובות', 'Herzliya Municipality — Q&A'), u: 'https://www.herzliya.muni.il/uploads/n/1774261366.6452.pdf', gov: true },
@@ -225,9 +256,7 @@
       ],
       srclabel: L('מקורות רשמיים:', 'Official sources:'),
       srcs: [
-        { t: L('נת"ע — הקו הירוק', 'NTA — the Green Line'), u: 'https://www.nta.co.il/light-rail/%D7%94%D7%A7%D7%95-%D7%94%D7%99%D7%A8%D7%95%D7%A7/', gov: true },
-        { t: L('עיריית ת"א — רכבת קלה', 'Tel Aviv Municipality — light rail'), u: 'https://www.tel-aviv.gov.il/Residents/Transportation/Pages/masstransporttrain.aspx' },
-        { t: L('תת"ל/71/ג — תקנון (PDF)', 'NTP/71/C — regulations (PDF)'), u: 'https://apps.land.gov.il/IturTabotData/takanonim/Artzi/9509574.pdf', gov: true }
+        { t: L('נת"ע — הקו הירוק', 'NTA — the Green Line'), u: 'https://www.nta.co.il/light-rail/%D7%94%D7%A7%D7%95-%D7%94%D7%99%D7%A8%D7%95%D7%A7/', gov: true }
       ]
     },
     {
@@ -251,5 +280,8 @@
     }
   ];
 
-  window.BS = { SLIDES: SLIDES, SRC: SRC, DISC: DISC, L: L };
+  /* Section order for the scroll deck / website (slide mode keeps SLIDES order) */
+  var SCROLL_ORDER = ['01', '03', '02', '04', '05', '06', '07', '08', '09', '10'];
+
+  window.BS = { SLIDES: SLIDES, SRC: SRC, DISC: DISC, L: L, SCROLL_ORDER: SCROLL_ORDER };
 })();
