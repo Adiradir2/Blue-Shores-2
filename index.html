@@ -27,6 +27,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
 .lt-nav::-webkit-scrollbar{display:none}
 .lt-stbody{display:flex;flex-direction:column;gap:14px}@media (min-width:760px){.lt-stbody{padding-top:47px}}
 .lt-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:0 28px}.lt-card{display:flex;flex-direction:column;border-top:1px solid #12233F;padding:11px 0 6px}.lt-ctitle{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:7px}.lt-crow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:7px 0;border-top:1px solid #E4DCCF}.lt-cval{white-space:nowrap;margin-inline-start:auto}.lt-nhead{max-width:22em}@media (min-width:520px){.lt-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 36px}}@media (min-width:980px){.lt-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px}.lt-card{background:#FFFFFF;border:1px solid #E4DCCF;border-top:2px solid #12233F;padding:14px 16px 16px}.lt-crow{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:3px;padding:12px 0}.lt-crow>span{text-align:start!important}.lt-cval{white-space:normal;margin-inline-start:0}.lt-ctitle{flex-direction:column-reverse;align-items:flex-start;gap:9px;margin-bottom:4px}.lt-bs{background:#E6F2F8;border-top:0;border-radius:2px;padding:11px 12px;margin-bottom:12px}.lt-nhead{max-width:none}}
+.lt-nudge{animation:ltNudge 1.8s cubic-bezier(.23,1,.32,1) infinite}@keyframes ltNudge{0%,60%,100%{transform:translateX(0)}30%{transform:translateX(var(--nx,-6px))}}[dir=ltr] .lt-nudge{--nx:6px}@media (prefers-reduced-motion:reduce){.lt-nudge{animation:none}}
 .lt-press{transition:transform 160ms cubic-bezier(.23,1,.32,1)}
 .lt-press:active{transform:scale(.97)}
 .lt-gal{transition:transform 160ms cubic-bezier(.23,1,.32,1);touch-action:pan-y;-webkit-user-select:none;user-select:none}
@@ -41,8 +42,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
 @supports not (aspect-ratio:1/1){.lt-gal{min-height:56vw}}
 @media print{.lt-reveal{opacity:1!important;transform:none!important}}
 </style>
-<script src="i18n.js?v=20261202n"></script>
-<script src="deck-content.js?v=20261202n"></script>
+<script src="i18n.js?v=20261202p"></script>
+<script src="deck-content.js?v=20261202p"></script>
 </helmet>
 <div dir="{{ dir }}" ref="{{ rootRef }}" style="min-height:100vh;overflow-x:clip;background:#FBF8F3;font-family:'Assistant',Arial,sans-serif;color:#12233F;font-size:17px;line-height:1.65">
 
@@ -247,6 +248,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
                             <img src="{{ mi.src }}" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{{ mi.op }};filter:{{ mi.fl }};transition:opacity 320ms cubic-bezier(.23,1,.32,1),filter 320ms cubic-bezier(.23,1,.32,1)">
                           </sc-for>
                           <span style="position:absolute;top:14px;inset-inline-start:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(18,35,63,.88);color:#FFFFFF;font-weight:800;font-size:14px;border-radius:2px;padding:7px 14px"><span dir="ltr" style="color:#BFE3F5">{{ morphCount }}</span>{{ morphTag }}</span>
+                          <sc-if value="{{ showReveal }}" hint-placeholder-val="{{ true }}">
+                            <span class="lt-reveal-cta" style="position:absolute;inset:auto 0 0 0;display:flex;align-items:flex-end;justify-content:flex-start;padding:clamp(48px,9vw,96px) clamp(16px,2.6vw,30px) clamp(14px,2vw,24px);background:linear-gradient(to top,rgba(18,35,63,.78),rgba(18,35,63,0));color:#FFFFFF;text-align:start;pointer-events:none">
+                              <span style="display:inline-flex;align-items:baseline;gap:12px;font-family:'Heebo','Assistant',sans-serif;font-size:clamp(19px,2.5vw,30px);font-weight:500;letter-spacing:.3px;line-height:1.3;border-bottom:1.5px solid #FFFFFF;padding-bottom:5px">{{ revealLabel }}<span aria-hidden="true" class="lt-nudge" style="display:inline-block;font-weight:400">{{ nextArrow }}</span></span>
+                            </span>
+                          </sc-if>
                         </button>
                         <button type="button" class="lt-press" onClick="{{ galPrev }}" aria-label="{{ prevImg }}" style="position:absolute;top:50%;margin-top:-24px;inset-inline-start:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#12233F;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(18,35,63,.25);display:flex;align-items:center;justify-content:center" style-hover="background:#FFFFFF"><span aria-hidden="true">{{ prevArrow }}</span></button>
                         <button type="button" class="lt-press" onClick="{{ galNext }}" aria-label="{{ nextImg }}" style="position:absolute;top:50%;margin-top:-24px;inset-inline-end:12px;width:48px;height:48px;border-radius:50%;border:0;background:#12233F;color:#FFFFFF;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(18,35,63,.3);display:flex;align-items:center;justify-content:center" style-hover="background:#0A4E78"><span aria-hidden="true">{{ nextArrow }}</span></button>
@@ -370,10 +376,10 @@ const LANGS = [
 ];
 const CODES = LANGS.map((l) => l.code);
 const UI = {
-  he: { fs: 'מסך מלא', fsExit: 'יציאה ממסך מלא', brand: 'קבוצת שניידר נדל"ן', line: 'חוף התכלת · הרצליה', short: 'מקוצר', full: 'מלא', mode: 'גרסת המצגת', lang: 'שפה', nav: 'פרקים', cue: 'גלשו למטה', toFull: 'למצגת המלאה', toFullSub: 'כל הפרטים, ההסברים והמקורות', allSrc: 'לכל המקורות — במצגת המלאה', next: 'התמונה הבאה', prev: 'התמונה הקודמת', official: 'מקור ממשלתי רשמי', gov: 'מקורות רשמיים', other: 'מקורות נוספים' },
-  en: { fs: 'Full screen', fsExit: 'Exit full screen', brand: 'Schneider Real Estate Group', line: 'Blue Shores · Herzliya', short: 'Short', full: 'Full', mode: 'Presentation version', lang: 'Language', nav: 'Sections', cue: 'Scroll down', toFull: 'See the full presentation', toFullSub: 'All the details, explanations and sources', allSrc: 'All sources — in the full presentation', next: 'Next image', prev: 'Previous image', official: 'Official government source', gov: 'Official sources', other: 'Other sources' },
-  fr: { fs: 'Plein écran', fsExit: 'Quitter le plein écran', brand: 'Groupe Schneider Immobilier', line: "Rivages d'Azur · Herzliya", short: 'Court', full: 'Complet', mode: 'Version de la présentation', lang: 'Langue', nav: 'Sections', cue: 'Faites défiler', toFull: 'Voir la présentation complète', toFullSub: 'Tous les détails, explications et sources', allSrc: 'Toutes les sources — dans la présentation complète', next: 'Image suivante', prev: 'Image précédente', official: 'Source gouvernementale', gov: 'Sources officielles', other: 'Autres sources' },
-  es: { fs: 'Pantalla completa', fsExit: 'Salir de pantalla completa', brand: 'Grupo Schneider Bienes Raíces', line: 'Costa Azul · Herzliya', short: 'Breve', full: 'Completa', mode: 'Versión de la presentación', lang: 'Idioma', nav: 'Secciones', cue: 'Desplácese', toFull: 'Ver la presentación completa', toFullSub: 'Todos los detalles, explicaciones y fuentes', allSrc: 'Todas las fuentes — en la presentación completa', next: 'Imagen siguiente', prev: 'Imagen anterior', official: 'Fuente gubernamental', gov: 'Fuentes oficiales', other: 'Otras fuentes' }
+  he: { reveal: 'לחצו לגלות את התוכנית', fs: 'מסך מלא', fsExit: 'יציאה ממסך מלא', brand: 'קבוצת שניידר נדל"ן', line: 'חוף התכלת · הרצליה', short: 'מקוצר', full: 'מלא', mode: 'גרסת המצגת', lang: 'שפה', nav: 'פרקים', cue: 'גלשו למטה', toFull: 'למצגת המלאה', toFullSub: 'כל הפרטים, ההסברים והמקורות', allSrc: 'לכל המקורות — במצגת המלאה', next: 'התמונה הבאה', prev: 'התמונה הקודמת', official: 'מקור ממשלתי רשמי', gov: 'מקורות רשמיים', other: 'מקורות נוספים' },
+  en: { reveal: 'Click to see the plan', fs: 'Full screen', fsExit: 'Exit full screen', brand: 'Schneider Real Estate Group', line: 'Blue Shores · Herzliya', short: 'Short', full: 'Full', mode: 'Presentation version', lang: 'Language', nav: 'Sections', cue: 'Scroll down', toFull: 'See the full presentation', toFullSub: 'All the details, explanations and sources', allSrc: 'All sources — in the full presentation', next: 'Next image', prev: 'Previous image', official: 'Official government source', gov: 'Official sources', other: 'Other sources' },
+  fr: { reveal: 'Cliquez pour découvrir le plan', fs: 'Plein écran', fsExit: 'Quitter le plein écran', brand: 'Groupe Schneider Immobilier', line: "Rivages d'Azur · Herzliya", short: 'Court', full: 'Complet', mode: 'Version de la présentation', lang: 'Langue', nav: 'Sections', cue: 'Faites défiler', toFull: 'Voir la présentation complète', toFullSub: 'Tous les détails, explications et sources', allSrc: 'Toutes les sources — dans la présentation complète', next: 'Image suivante', prev: 'Image précédente', official: 'Source gouvernementale', gov: 'Sources officielles', other: 'Autres sources' },
+  es: { reveal: 'Haga clic para descubrir el plan', fs: 'Pantalla completa', fsExit: 'Salir de pantalla completa', brand: 'Grupo Schneider Bienes Raíces', line: 'Costa Azul · Herzliya', short: 'Breve', full: 'Completa', mode: 'Versión de la presentación', lang: 'Idioma', nav: 'Secciones', cue: 'Desplácese', toFull: 'Ver la presentación completa', toFullSub: 'Todos los detalles, explicaciones y fuentes', allSrc: 'Todas las fuentes — en la presentación completa', next: 'Imagen siguiente', prev: 'Imagen anterior', official: 'Fuente gubernamental', gov: 'Fuentes oficiales', other: 'Otras fuentes' }
 };
 const NAV = {
   '03': { he: 'התוכנית', en: 'The plan', fr: 'Le plan', es: 'El plan' },
@@ -681,7 +687,7 @@ class Component extends DCLogic {
       nextImg: u.next, prevImg: u.prev, nextArrow: rtl ? '←' : '→', prevArrow: rtl ? '→' : '←',
       morphImgs: imgs.map((im, j) => ({ src: im.src, op: j === k ? 1 : 0, fl: j === k ? 'blur(0px)' : 'blur(2px)' })),
       morphDots: imgs.map((im, j) => ({ tag: this.tx(im.tag), cp: j === k ? 'inset(0 0 round 3px)' : 'inset(0 9px round 3px)', bg: j === k ? BLUE : '#C3CAD6', pick: () => this.setState({ mi: j }) })),
-      morphTag: this.tx(cur.tag), morphCap: this.tx(cur.cap), morphCount: (k + 1) + '/' + m, morphCredit: this.tx(morph.credit),
+      morphTag: this.tx(cur.tag), morphCap: this.tx(cur.cap), morphCount: (k + 1) + '/' + m, showReveal: k === 0 && m > 1, revealLabel: u.reveal, morphCredit: this.tx(morph.credit),
       toggleMorph: () => { if (this._swiped) { this._swiped = false; return; } this.stepMorph(1); },
       galNext: () => this.stepMorph(1), galPrev: () => this.stepMorph(-1),
       galDown: (e) => { this._gal = { x: e.clientX, y: e.clientY, t: Date.now() }; },
