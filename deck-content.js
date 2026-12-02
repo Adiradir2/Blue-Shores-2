@@ -168,25 +168,25 @@
             ex: {
               label: L('דוגמה להמחשה', 'Illustrative example'),
               land: L('83 מ"ר קרקע', '83 sqm of land'), landV: L('1.2 מיליון ₪', '₪1.2M'),
-              apt: L('דירה של כ־125 מ"ר', 'An apartment of ~125 sqm'), aptV: L('6 מיליון ₪', '₪6M'),
+              apt: L('דירה של כ־120 מ"ר', 'An apartment of ~120 sqm'), aptV: L('6.5 מיליון ₪', '₪6.5M'),
               mid: L('אותן זכויות', 'the same rights')
             },
             rows: [
               { k: L('מע"מ 18%', 'VAT 18%'), aL: L('קבלן', 'From a developer'), bL: L('חוף התכלת', 'Blue Shores'), bv2: L('אין על הקרקע', 'None on the land'),
-                av: L('~915 אלף ₪', '~₪915K'), a: L('כלול במחיר הדירה (18% מתוך 6 מיליון ₪ כולל מע"מ)', 'Included in the apartment price (18% within ₪6M incl. VAT)'),
+                av: L('~990 אלף ₪', '~₪990K'), a: L('כלול במחיר הדירה (18% מתוך 6.5 מיליון ₪ כולל מע"מ)', 'Included in the apartment price (18% within ₪6.5M incl. VAT)'),
                 bv: L('אין מע"מ על הקרקע', 'No VAT on the land'), b: L('אין מע"מ על הקרקע ועל רווח היזם — מע"מ חל רק על שירותי הבנייה', 'No VAT on the land or on a developer margin — VAT applies only to construction services'), st: 'saved' },
               { k: L('מס רכישה 6%', 'Purchase tax 6%'), aL: L('קבלן · משווי הדירה', 'Developer · on the apartment'), bL: L('חוף התכלת · מעלות רכישת הקרקע', 'Blue Shores · on the land cost'),
-                av: L('~360 אלף ₪', '~₪360K'), a: L('6% משווי הדירה הגמורה (6 מיליון ₪)', '6% of the finished apartment\'s value (₪6M)'),
-                bv: L('~68 אלף ₪', '~₪68K'), b: L('6% על עלות רכישת הקרקע (מחיר הקרקע + עמלת שיווק + שכ"ט עו"ד) — חיסכון של כ־292 אלף ₪', '6% of the land acquisition cost (land price + marketing fee + legal fee) — a saving of ~₪292K'), st: 'saved' },
-              { k: L('רווח יזמי', 'Developer profit'), aL: L('קבלן · ~15% מהעלויות', 'Developer · ~15% of costs'), bL: L('חוף התכלת · הקבוצה היא היזם', 'Blue Shores · the group is the developer'),
-                av: L('~660 אלף ₪', '~₪660K'), a: L('מגולם במחיר הדירה — לפי רווח יזמי מקובל של כ־15% מהעלויות', 'Built into the apartment price — based on a customary developer profit of ~15% of costs'),
+                av: L('~390 אלף ₪', '~₪390K'), a: L('6% משווי הדירה הגמורה (6.5 מיליון ₪)', '6% of the finished apartment\'s value (₪6.5M)'),
+                bv: L('~68 אלף ₪', '~₪68K'), b: L('6% על עלות רכישת הקרקע (מחיר הקרקע + עמלת שיווק + שכ"ט עו"ד) — חיסכון של כ־322 אלף ₪', '6% of the land acquisition cost (land price + marketing fee + legal fee) — a saving of ~₪322K'), st: 'saved' },
+              { k: L('רווח יזמי', 'Developer profit'), aL: L('קבלן · יזמות 18%', 'Developer · 18% margin'), bL: L('חוף התכלת · הקבוצה היא היזם', 'Blue Shores · the group is the developer'),
+                av: L('~840 אלף ₪', '~₪840K'), a: L('מגולם במחיר הדירה — לפי רווח יזמי של 18%', 'Built into the apartment price — based on an 18% developer margin'),
                 bv: L('0 ₪', '₪0'), b: L('נחסך — חברי הקבוצה הם היזם', 'Saved — the group members act as the developer'), st: 'saved' },
               { k: L('היטל השבחה', 'Betterment levy'), aL: L('קבלן · מגולם במחיר', 'Developer · priced in'), av: L('~400–600 אלף ₪', '~₪400–600K'), bL: L('חוף התכלת · מגורים 4 שנים', 'Blue Shores · live there 4 years'), bv2: L('פטור עד 140 מ"ר', 'Exempt up to 140 sqm'),
                 a: L('משולם ע"י היזם ומגולם במחיר', 'Paid by the developer and priced in'),
                 b: L('פטור עד 140 מ"ר לדירה שבעליה גרים בה 4 שנים · משקיע שאינו מתגורר חייב בהיטל מלא', 'Exempt up to 140 sqm for an owner who lives in the apartment for 4 years · a non-resident investor pays the full levy'), st: 'cond', u: 'https://www.gov.il/he/pages/bidguide?chapterIndex=8', ul: L('לנוסח החוק והתנאים ↗', 'Statute & conditions ↗') }
             ],
             cards: true,
-            foot: L('דוגמה להמחשה בלבד, אינה הצעה או התחייבות לשווי. הסכומים מעוגלים. דירה חדשה נמכרת במחיר הכולל מע"מ; בהסכם השיתוף מע"מ חל רק על שירותי הבנייה. שיעור מס הרכישה על דירה תלוי במעמד הרוכש (6% לצורך ההמחשה). מס הרכישה על הקרקע מחושב על מחיר הקרקע בתוספת עמלת השיווק ושכר טרחת עורך הדין. רווח יזמי לפי הנחה של כ־15% מעלויות הפרויקט. פטור היטל ההשבחה חל רק על בעלים המתגוררים בדירה 4 שנים — משקיע שאינו מתגורר חייב בהיטל מלא. עלויות הבנייה, הפיתוח והמימון אינן כלולות בהשוואה.', 'Illustrative example only — not an offer or a commitment on value. Amounts are rounded. New apartments are sold at a VAT-inclusive price; under the sharing agreement VAT applies only to construction services. Purchase tax on an apartment depends on the buyer\'s status (6% for illustration). Purchase tax on the land is calculated on the land price plus the marketing fee and the legal fee. Developer profit assumes ~15% of project costs. The betterment levy exemption applies only to owners who live in the apartment for 4 years — a non-resident investor pays the full levy. Construction, development and financing costs are not included in this comparison.'),
+            foot: L('דוגמה להמחשה בלבד, אינה הצעה או התחייבות לשווי. הסכומים מעוגלים. דירה חדשה נמכרת במחיר הכולל מע"מ; בהסכם השיתוף מע"מ חל רק על שירותי הבנייה. שיעור מס הרכישה על דירה תלוי במעמד הרוכש (6% לצורך ההמחשה). מס הרכישה על הקרקע מחושב על מחיר הקרקע בתוספת עמלת השיווק ושכר טרחת עורך הדין. רווח יזמי לפי הנחה של 18% יזמות. פטור היטל ההשבחה חל רק על בעלים המתגוררים בדירה 4 שנים — משקיע שאינו מתגורר חייב בהיטל מלא. עלויות הבנייה, הפיתוח והמימון אינן כלולות בהשוואה.', 'Illustrative example only — not an offer or a commitment on value. Amounts are rounded. New apartments are sold at a VAT-inclusive price; under the sharing agreement VAT applies only to construction services. Purchase tax on an apartment depends on the buyer\'s status (6% for illustration). Purchase tax on the land is calculated on the land price plus the marketing fee and the legal fee. Developer profit assumes an 18% developer margin. The betterment levy exemption applies only to owners who live in the apartment for 4 years — a non-resident investor pays the full levy. Construction, development and financing costs are not included in this comparison.'),
             savedLabel: L('נחסך', 'Saved'),
             condLabel: L('בתנאים', 'Conditional'),
             costLabel: L('משולם', 'Paid')
