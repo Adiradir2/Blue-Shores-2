@@ -28,6 +28,50 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
 .lt-stbody{display:flex;flex-direction:column;gap:14px}@media (min-width:760px){.lt-stbody{padding-top:47px}}
 .lt-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:0 28px}.lt-card{display:flex;flex-direction:column;border-top:1px solid #12233F;padding:11px 0 6px}.lt-ctitle{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:7px}.lt-crow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:7px 0;border-top:1px solid #E4DCCF}.lt-cval{white-space:nowrap;margin-inline-start:auto}.lt-nhead{max-width:22em}@media (min-width:520px){.lt-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 36px}}@media (min-width:980px){.lt-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px}.lt-card{background:#FFFFFF;border:1px solid #E4DCCF;border-top:2px solid #12233F;padding:14px 16px 16px}.lt-crow{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:3px;padding:12px 0}.lt-crow>span{text-align:start!important}.lt-cval{white-space:normal;margin-inline-start:0}.lt-ctitle{flex-direction:column-reverse;align-items:flex-start;gap:9px;margin-bottom:4px}.lt-bs{background:#E6F2F8;border-top:0;border-radius:2px;padding:11px 12px;margin-bottom:12px}.lt-nhead{max-width:none}}
 .lt-nudge{animation:ltNudge 1.8s cubic-bezier(.23,1,.32,1) infinite}@keyframes ltNudge{0%,60%,100%{transform:translateX(0)}30%{transform:translateX(var(--nx,-6px))}}[dir=ltr] .lt-nudge{--nx:6px}@media (prefers-reduced-motion:reduce){.lt-nudge{animation:none}}
+.sv-wrap{max-width:1080px;margin:0 auto;padding:0 clamp(22px,5vw,40px)}
+.sv-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;background:#12233F;color:#fff;border:1px solid #12233F;border-radius:2px;font-family:inherit;font-size:16px;font-weight:600;letter-spacing:.4px;cursor:pointer;white-space:nowrap}
+.sv-btn.light{background:#fff;color:#12233F;border-color:#fff}
+.sv-meet{min-height:44px;padding:6px 14px;font-size:14.5px;flex:0 0 auto}
+.sv-meet .st{display:none}
+.sv-hero{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;color:#fff;background:#12233F;overflow:hidden}
+.sv-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sv-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,35,63,.88),rgba(18,35,63,.15) 62%)}
+.sv-hero .sv-wrap{position:relative;z-index:1;width:100%;padding-block:clamp(36px,7vw,72px)}
+.sv-eye{font-size:14px;font-weight:500;letter-spacing:3px;color:#55647A;margin:0 0 10px}
+.sv-hero .sv-eye{color:#DCEFFA;letter-spacing:4px}
+.sv-h1{font-family:'Heebo','Assistant',sans-serif;font-weight:200;font-size:clamp(40px,8vw,84px);line-height:1.05;letter-spacing:-2px;margin:0 0 12px;color:#fff}
+.sv-hero p.sv-sub{font-size:clamp(18px,2.4vw,23px);font-weight:400;margin:0 0 26px;max-width:26em;color:#fff}
+.sv-sec{padding:clamp(56px,9vw,112px) 0;border-top:1px solid #E4DCCF}
+.sv-sec.alt{background:#fff}
+.sv-h2{font-family:'Heebo','Assistant',sans-serif;font-weight:200;font-size:clamp(32px,5.4vw,60px);line-height:1.1;letter-spacing:-1.5px;margin:0 0 14px;color:#12233F;text-wrap:balance}
+.sv-lead{font-size:clamp(18px,2.1vw,21px);line-height:1.6;color:#55647A;margin:0 0 clamp(24px,4vw,40px);max-width:32em;text-wrap:pretty}
+.sv-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,20px)}
+.sv-stats.key{grid-template-columns:1.25fr 1fr 1fr;margin-top:clamp(24px,4vw,40px)}
+.sv-stat{border-top:1px solid #12233F;padding-top:clamp(14px,2vw,22px)}
+.sv-stat>b{display:block;font-family:'Heebo','Assistant',sans-serif;font-weight:200;font-size:clamp(30px,4.3vw,54px);line-height:1;letter-spacing:-1.5px;color:#0B6FA4;white-space:nowrap}
+.sv-stat>b small{font-family:'Assistant',sans-serif;font-size:max(.38em,14.5px);font-weight:800;letter-spacing:0;color:#12233F}
+.sv-stat>span{display:block;margin-top:8px;font-size:15.5px;color:#55647A;line-height:1.4}
+.sv-stats.even .sv-stat>b{font-size:clamp(26px,3.3vw,42px);font-weight:300;letter-spacing:-.5px;line-height:1.15;white-space:normal}
+.sv-stats.even .sv-stat>b small{font-size:max(.5em,14.5px)}
+.sv-hot{background:#12233F;border-top:0;border-radius:2px;padding:clamp(18px,2.4vw,28px)}
+.sv-hot em{display:block;font-style:normal;font-size:13.5px;font-weight:500;letter-spacing:2.5px;color:#BFE3F5;margin-bottom:10px}
+.sv-hot>b{color:#fff;font-size:clamp(52px,7vw,92px);letter-spacing:-3px}
+.sv-hot>span{color:#fff;font-size:clamp(16.5px,1.8vw,19px);margin-top:12px}
+.sv-hot a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:#BFE3F5;font-size:14.5px;text-decoration:underline;text-underline-offset:4px}
+.sv-saves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sv-save{background:#FBF8F3;border:1px solid #E4DCCF;border-top:2px solid #12233F;padding:16px 16px 18px}
+.sv-save i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:13.5px;font-weight:800;padding:2px 11px;border-radius:2px;border:1px solid #0B6FA4}
+.sv-save b{display:block;margin-top:10px;font-family:'Heebo','Assistant',sans-serif;font-size:clamp(19px,2.1vw,23px);font-weight:600;line-height:1.25;color:#12233F}
+.sv-save>span{display:block;margin-top:6px;font-size:15.5px;line-height:1.45;color:#55647A;text-wrap:pretty}
+.sv-firon{background:#E6F2F8;border:1px solid #9CC9E0;border-radius:2px;padding:clamp(20px,3vw,32px);margin-bottom:18px;max-width:46em}
+.sv-firon .sv-eye{color:#0A4E78;margin-bottom:6px}
+.sv-firon h3{font-family:'Heebo','Assistant',sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:500;margin:0 0 10px;letter-spacing:-.3px;color:#12233F}
+.sv-firon p.tx{margin:0 0 4px;font-size:17px;line-height:1.65;color:#12233F;text-wrap:pretty}
+.sv-firon a{display:inline-flex;align-items:center;min-height:44px;color:#0A4E78;font-weight:700;font-size:15.5px;text-decoration:underline;text-underline-offset:5px}
+.sv-who{display:flex;flex-wrap:wrap;gap:12px}
+.sv-chip{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:1px solid #C9CFD8;border-radius:2px;font-size:15.5px;font-weight:500;color:#12233F}
+@media (max-width:700px){.sv-stats,.sv-stats.key{grid-template-columns:1fr}.sv-stat{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:14px 0}.sv-stat>span{margin:0;text-align:end}.sv-stats.even .sv-stat{display:block}.sv-stats.even .sv-stat>span{text-align:start;margin-top:4px}.sv-hot{display:block;padding:20px;margin-bottom:6px}.sv-hot>span{text-align:start;margin-top:10px}.sv-saves{grid-template-columns:repeat(2,minmax(0,1fr))}.sv-meet{padding:6px 10px;font-size:14px}.sv-meet .lg{display:none}.sv-meet .st{display:inline}}
+@media (max-width:359px){.sv-meet{display:none}}
 .lt-press{transition:transform 160ms cubic-bezier(.23,1,.32,1)}
 .lt-press:active{transform:scale(.97)}
 .lt-gal{transition:transform 160ms cubic-bezier(.23,1,.32,1);touch-action:pan-y;-webkit-user-select:none;user-select:none}
@@ -42,8 +86,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
 @supports not (aspect-ratio:1/1){.lt-gal{min-height:56vw}}
 @media print{.lt-reveal{opacity:1!important;transform:none!important}}
 </style>
-<script src="i18n.js?v=20261202p"></script>
-<script src="deck-content.js?v=20261202p"></script>
+<script src="i18n.js?v=20261203b"></script>
+<script src="deck-content.js?v=20261203b"></script>
 </helmet>
 <div dir="{{ dir }}" ref="{{ rootRef }}" style="min-height:100vh;overflow-x:clip;background:#FBF8F3;font-family:'Assistant',Arial,sans-serif;color:#12233F;font-size:17px;line-height:1.65">
 
@@ -52,11 +96,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
       <img src="assets/logo.png" alt="{{ brand }}" width="910" height="242" style="height:{{ logoH }};width:auto;display:block;border-radius:6px;flex:0 1 auto;min-width:0;object-fit:contain">
       <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}"><span style="font-size:14px;font-weight:700;color:#55647A;white-space:nowrap">{{ brandLine }}</span></sc-if>
       <span style="flex:1 1 auto"></span>
-      <div role="group" aria-label="{{ modeLabel }}" style="display:flex;background:#FFFFFF;border:1px solid #E4DCCF;border-radius:2px;padding:3px;flex:0 0 auto">
-        <sc-for list="{{ modes }}" as="m" hint-placeholder-count="2">
-          <button type="button" class="lt-press" onClick="{{ m.pick }}" aria-pressed="{{ m.pressed }}" style="min-height:44px;min-width:50px;padding:6px {{ segPad }};border:0;border-radius:2px;font-family:inherit;font-size:14.5px;font-weight:800;cursor:pointer;background:{{ m.bg }};color:{{ m.fg }}">{{ m.label }}</button>
-        </sc-for>
-      </div>
+      <button type="button" class="sv-switch lt-press" onClick="{{ switchMode }}" style="flex:0 0 auto;min-height:44px;padding:6px {{ segPad }};background:#FFFFFF;border:1px solid #E4DCCF;border-radius:2px;font-family:inherit;font-size:14.5px;font-weight:700;color:#12233F;cursor:pointer;white-space:nowrap" style-hover="border-color:#0B6FA4">{{ switchLabel }}</button>
       <sc-if value="{{ fsOk }}" hint-placeholder-val="{{ false }}">
         <button type="button" class="lt-press" onClick="{{ toggleFs }}" aria-label="{{ fsLabel }}" title="{{ fsLabel }}" style="flex:0 0 auto;width:44px;height:44px;padding:0;background:#FFFFFF;border:1px solid #E4DCCF;border-radius:2px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center" style-hover="border-color:#0B6FA4"><span aria-hidden="true" style="display:block;width:18px;height:18px;background-image:{{ fsIcon }};background-size:contain;background-repeat:no-repeat"></span></button>
       </sc-if>
@@ -70,7 +110,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
           </div>
         </sc-if>
       </div>
+      <button type="button" class="sv-btn sv-meet lt-press" onClick="{{ meet }}"><span class="lg">{{ meetLabel }}</span><span class="st">{{ meetShort }}</span></button>
     </div>
+    <sc-if value="{{ isFull }}" hint-placeholder-val="{{ true }}">
     <nav class="lt-nav" aria-label="{{ navLabel }}" style="border-top:1px solid rgba(228,220,207,.6)">
       <div style="max-width:1160px;margin:0 auto;display:flex;gap:2px;padding:0 clamp(6px,2.4vw,18px);white-space:nowrap">
         <sc-for list="{{ nav }}" as="n" hint-placeholder-count="8">
@@ -78,9 +120,59 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
         </sc-for>
       </div>
     </nav>
+    </sc-if>
   </header>
 
   <main>
+
+    <sc-for list="{{ shortList }}" as="sh" hint-placeholder-count="0">
+      <div>
+        <div class="sv-hero"><img class="lt-hero" src="assets/hero.jpg" alt="" width="1800" height="820"><div class="sv-wrap"><p class="sv-eye">{{ brand }}</p><h1 class="sv-h1">{{ sh.t1 }}<br>{{ sh.t2 }}</h1><p class="sv-sub">{{ sh.sub }}</p><button type="button" class="sv-btn light lt-press" onClick="{{ meet }}">{{ sh.meet }}</button></div></div>
+
+        <section class="sv-sec" style="border-top:0"><div class="sv-wrap"><p class="sv-eye">{{ sh.e1 }}</p><h2 class="sv-h2">{{ sh.h1 }}</h2><p class="sv-lead">{{ sh.l1 }}</p>
+          <figure style="margin:0">
+                      <div style="position:relative;margin-inline:calc((100% - max(100%,min(85vw,1400px)))/2)">
+                        <button type="button" class="lt-gal" onClick="{{ toggleMorph }}" onPointerDown="{{ galDown }}" onPointerUp="{{ galUp }}" onPointerCancel="{{ galCancel }}" aria-label="{{ nextImg }}" style="position:relative;display:block;width:100%;padding:0;border:0;border-radius:2px;background:#E9EEEA;cursor:pointer;overflow:hidden;aspect-ratio:{{ galAr }};font-family:inherit">
+                          <sc-for list="{{ morphImgs }}" as="mi" hint-placeholder-count="2">
+                            <img src="{{ mi.src }}" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:{{ mi.op }};filter:{{ mi.fl }};transition:opacity 320ms cubic-bezier(.23,1,.32,1),filter 320ms cubic-bezier(.23,1,.32,1)">
+                          </sc-for>
+                          <span style="position:absolute;top:14px;inset-inline-start:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(18,35,63,.88);color:#FFFFFF;font-weight:800;font-size:14px;border-radius:2px;padding:7px 14px"><span dir="ltr" style="color:#BFE3F5">{{ morphCount }}</span>{{ morphTag }}</span>
+                          <sc-if value="{{ showReveal }}" hint-placeholder-val="{{ true }}">
+                            <span class="lt-reveal-cta" style="position:absolute;inset:auto 0 0 0;display:flex;align-items:flex-end;justify-content:flex-start;padding:clamp(48px,9vw,96px) clamp(16px,2.6vw,30px) clamp(14px,2vw,24px);background:linear-gradient(to top,rgba(18,35,63,.78),rgba(18,35,63,0));color:#FFFFFF;text-align:start;pointer-events:none">
+                              <span style="display:inline-flex;align-items:baseline;gap:12px;font-family:'Heebo','Assistant',sans-serif;font-size:clamp(19px,2.5vw,30px);font-weight:500;letter-spacing:.3px;line-height:1.3;border-bottom:1.5px solid #FFFFFF;padding-bottom:5px">{{ revealLabel }}<span aria-hidden="true" class="lt-nudge" style="display:inline-block;font-weight:400">{{ nextArrow }}</span></span>
+                            </span>
+                          </sc-if>
+                        </button>
+                        <button type="button" class="lt-press" onClick="{{ galPrev }}" aria-label="{{ prevImg }}" style="position:absolute;top:50%;margin-top:-24px;inset-inline-start:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#12233F;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(18,35,63,.25);display:flex;align-items:center;justify-content:center" style-hover="background:#FFFFFF"><span aria-hidden="true">{{ prevArrow }}</span></button>
+                        <button type="button" class="lt-press" onClick="{{ galNext }}" aria-label="{{ nextImg }}" style="position:absolute;top:50%;margin-top:-24px;inset-inline-end:12px;width:48px;height:48px;border-radius:50%;border:0;background:#12233F;color:#FFFFFF;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(18,35,63,.3);display:flex;align-items:center;justify-content:center" style-hover="background:#0A4E78"><span aria-hidden="true">{{ nextArrow }}</span></button>
+                      </div>
+                      <div style="display:flex;justify-content:center;gap:2px;margin-top:4px">
+                        <sc-for list="{{ morphDots }}" as="md" hint-placeholder-count="6">
+                          <button type="button" onClick="{{ md.pick }}" aria-label="{{ md.tag }}" style="background:transparent;border:0;padding:18px 9px;min-width:44px;min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center">
+                            <span style="display:block;height:6px;border-radius:2px;width:26px;clip-path:{{ md.cp }};background:{{ md.bg }};transition:clip-path 250ms cubic-bezier(.23,1,.32,1),background 200ms ease"></span>
+                          </button>
+                        </sc-for>
+                      </div>
+                      <figcaption style="font-size:15px;color:#12233F;line-height:1.6;text-wrap:pretty;text-align:center;max-width:46em;margin:0 auto">{{ morphCap }} <span style="color:#55647A">· {{ morphCredit }}</span></figcaption>
+                    </figure>
+          <div class="sv-stats key"><div class="sv-stat sv-hot"><em>{{ sh.kEye }}</em><b>2029</b><span>{{ sh.kTx }}</span><a href="https://www.herzliya.muni.il/uploads/n/1774261366.6452.pdf" target="_blank" rel="noopener">{{ sh.kLink }}</a></div><div class="sv-stat"><b>{{ sh.a1 }} <small>{{ sh.a1u }}</small></b><span>{{ sh.a1k }}</span></div><div class="sv-stat"><b>{{ sh.a2 }} <small>{{ sh.a2u }}</small></b><span>{{ sh.a2k }}</span></div></div>
+        </div></section>
+
+        <section class="sv-sec alt"><div class="sv-wrap"><p class="sv-eye">{{ sh.e2 }}</p><h2 class="sv-h2">{{ sh.h2a }}<br>{{ sh.h2b }}</h2><p class="sv-lead">{{ sh.l2 }}</p>
+          <div class="sv-stats even"><div class="sv-stat"><b>{{ sh.w1 }}</b><span>{{ sh.w1k }}</span></div><div class="sv-stat"><b>{{ sh.w2 }} <small>{{ sh.w2u }}</small></b><span>{{ sh.w2k }}</span></div><div class="sv-stat"><b><span dir="ltr" style="display:inline-block">2030–2033</span></b><span>{{ sh.w3k }}</span></div></div>
+        </div></section>
+
+        <section class="sv-sec"><div class="sv-wrap"><p class="sv-eye">{{ sh.e3 }}</p><h2 class="sv-h2">{{ sh.h3a }}<br>{{ sh.h3b }}</h2><p class="sv-lead">{{ sh.l3 }}</p>
+          <div class="sv-saves"><div class="sv-save"><i style="background:#0B6FA4;color:#fff">{{ sh.saved }}</i><b>{{ sh.c1 }}</b></div><div class="sv-save"><i style="background:#0B6FA4;color:#fff">{{ sh.saved }}</i><b>{{ sh.c2 }}</b><span>{{ sh.c2s }}</span></div><div class="sv-save"><i style="background:#0B6FA4;color:#fff">{{ sh.saved }}</i><b>{{ sh.c3 }}</b><span>{{ sh.c3s }}</span></div><div class="sv-save"><i style="background:transparent;color:#0A4E78">{{ sh.cond }}</i><b>{{ sh.c4 }}</b><span>{{ sh.c4s }}</span></div></div>
+        </div></section>
+
+        <section class="sv-sec alt"><div class="sv-wrap"><p class="sv-eye">{{ sh.e4 }}</p><h2 class="sv-h2">{{ brand }}</h2><p class="sv-lead" style="max-width:38em">{{ sh.l4 }}</p>
+          <div class="sv-firon"><p class="sv-eye">{{ sh.fEye }}</p><h3>{{ sh.fH }}</h3><p class="tx">{{ sh.fTx }}</p><a href="https://www.firon.co.il/he/" target="_blank" rel="noopener">{{ sh.fLink }}</a></div>
+          <div class="sv-who"><span class="sv-chip">{{ sh.ch1 }}</span><span class="sv-chip">{{ sh.ch2 }}</span></div>
+        </div></section>
+      </div>
+    </sc-for>
+
     <sc-for list="{{ secs }}" as="s" hint-placeholder-count="9">
       <div>
 
@@ -133,7 +225,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
                     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(12px,1.8vw,20px)">
                       <sc-for list="{{ b.items }}" as="st" hint-placeholder-count="3">
                         <div style="display:{{ statDisp }};align-items:center;justify-content:space-between;gap:14px;padding:{{ statPad }};border-top:1px solid #12233F">
-                          <div style="flex:0 0 auto;white-space:nowrap;font-family:'Heebo','Assistant',sans-serif;font-size:{{ statNum }};font-weight:200;line-height:1;letter-spacing:-1.5px;color:#0B6FA4"><span dir="ltr" style="display:inline-block">{{ st.v }}</span><span style="font-family:'Assistant',sans-serif;font-size:clamp(15.5px,1.7vw,18px);font-weight:800;letter-spacing:0;color:#12233F"> {{ st.u }}</span></div>
+                          <div style="flex:0 0 auto;white-space:nowrap;font-family:'Heebo','Assistant',sans-serif;font-size:{{ statNum }};font-weight:200;line-height:1;letter-spacing:-1.5px;color:#0B6FA4"><span dir="{{ st.vdir }}" style="display:inline-block">{{ st.v }}</span><span style="font-family:'Assistant',sans-serif;font-size:clamp(15.5px,1.7vw,18px);font-weight:800;letter-spacing:0;color:#12233F"> {{ st.u }}</span></div>
                           <div style="margin-top:{{ statGap }};font-size:clamp(15px,1.6vw,16.5px);color:#55647A;line-height:1.45;text-align:{{ statAlign }};text-wrap:balance">{{ st.k }}</div>
                         </div>
                       </sc-for>
@@ -341,22 +433,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0B
               <div style="font-size:clamp(14.5px,1.5vw,16px);font-weight:800;letter-spacing:.8px;color:#BFE3F5;margin-bottom:10px">{{ s.pill }}</div>
               <h2 style="font-family:'Heebo','Assistant',sans-serif;font-weight:300;font-size:clamp(32px,5.4vw,58px);line-height:1.12;margin:0 0 14px;letter-spacing:-1px;color:#FFFFFF">{{ s.h }}</h2>
               <p style="margin:0 0 clamp(22px,3vw,32px);font-size:clamp(17px,2vw,21px);line-height:1.6;color:#D6E2F0;max-width:38em;text-wrap:pretty">{{ s.lead }}</p>
-              <sc-if value="{{ isShort }}" hint-placeholder-val="{{ false }}">
-                <button type="button" class="lt-press" onClick="{{ toFull }}" style="display:flex;width:100%;align-items:center;justify-content:space-between;gap:14px;text-align:start;min-height:72px;padding:16px 22px;margin-bottom:16px;background:#BFE3F5;border:0;border-radius:2px;color:#12233F;font-family:inherit;cursor:pointer" style-hover="background:#FFFFFF">
-                  <span><span style="display:block;font-family:'Heebo','Assistant',sans-serif;font-size:clamp(21px,2.6vw,26px);font-weight:800;line-height:1.2">{{ toFullLabel }}</span><span style="display:block;font-size:15px;font-weight:600;color:#2B4466">{{ toFullSub }}</span></span>
-                  <span aria-hidden="true" style="font-size:24px;font-weight:800">{{ nextArrow }}</span>
-                </button>
-              </sc-if>
               <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-bottom:22px">
                 <sc-for list="{{ s.contacts }}" as="ct" hint-placeholder-count="2">
                   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:2px;padding:20px 22px">
                     <div style="font-size:14.5px;letter-spacing:.8px;color:#BFE3F5;font-weight:700;margin-bottom:4px">{{ ct.where }}</div>
                     <div style="font-family:'Heebo','Assistant',sans-serif;font-size:clamp(21px,2.4vw,25px);font-weight:700;color:#FFFFFF;margin-bottom:12px">{{ ct.name }}</div>
-                    <a class="lt-press" href="{{ ct.href }}" dir="ltr" style="display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;background:#FFFFFF;border-radius:2px;color:#12233F;font-size:18px;font-weight:800" style-hover="background:#BFE3F5">{{ ct.label }}</a>
+                    <a class="lt-press" href="{{ ct.href }}" target="_blank" rel="noopener" dir="ltr" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;min-height:52px;padding:8px 12px;background:#FFFFFF;border-radius:2px;color:#12233F;font-size:18px;font-weight:800" style-hover="background:#BFE3F5">{{ ct.label }}<span style="font-size:13.5px;font-weight:700;color:#FFFFFF;background:#1A7F4B;padding:2px 10px;border-radius:2px">{{ waLabel }}</span></a>
                   </div>
                 </sc-for>
               </div>
               <a class="lt-press" href="https://schgroup.co.il" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border:1px solid rgba(255,255,255,.4);border-radius:2px;color:#FFFFFF;font-size:15px;font-weight:700" style-hover="background:rgba(255,255,255,.12)">{{ s.siteLabel }} <span aria-hidden="true">↗</span></a>
+              <sc-if value="{{ isShort }}" hint-placeholder-val="{{ false }}">
+                <div><button type="button" onClick="{{ toFull }}" style="margin-top:18px;min-height:44px;padding:0;background:none;border:0;color:#DCEFFA;font-family:inherit;font-size:15.5px;text-decoration:underline;text-underline-offset:5px;cursor:pointer;text-align:start">{{ fullLink }}</button>
+                <p style="margin:18px 0 0;border-top:1px solid rgba(255,255,255,.2);padding-top:14px;font-size:13.5px;line-height:1.7;color:#C9D6E6;max-width:60em">{{ shortDisc }}</p></div>
+              </sc-if>
             </div>
           </section>
         </sc-if>
@@ -393,6 +483,7 @@ const NAV = {
   '10': { he: 'קשר', en: 'Contact', fr: 'Contact', es: 'Contacto' }
 };
 // Short version: which blocks of each section stay (everything else lives in the full version)
+const SH = {"he": {"meet": "לתיאום פגישה", "meetS": "לפגישה", "sub": "קרקע פרטית ברובע העירוני החדש של הרצליה, על קו החוף.", "e1": "01 — המקום", "h1": "בין הים לעיר", "l1": "רצועת חוף פתוחה בין מרינה הרצליה לגבול תל אביב, מהקרקעות המבוקשות בישראל.", "kEye": "לוח הזמנים · עיריית הרצליה", "kTx": "היתרי בנייה במתחם הראשון באזור 2029, לפי עיריית הרצליה", "kLink": "שאלות ותשובות של העירייה ↗", "a1": "כ-2,000", "a1u": "דונם", "a1k": "שטח התוכנית", "a2": "כ-14,100", "a2u": "יח\"ד", "a2k": "יחידות דיור מתוכננות", "e2": "02 — למה עכשיו", "h2a": "התוכנית אושרה.", "h2b": "המדינה מממנת את הפיתוח.", "l2": "התוכנית מאושרת, הסכם הגג נחתם והקו הירוק בדרך.", "w1": "אושרה למתן תוקף", "w1k": "תוכנית המתאר \"חוף התכלת\"", "w2": "כ-6", "w2u": "מיליארד ₪", "w2k": "הסכם גג בין המדינה לעיריית הרצליה", "w3k": "הקו הירוק במרכז המתחם, הפעלה מתוכננת", "e3": "03 — היתרון", "h3a": "קונים קרקע,", "h3b": "לא דירה מקבלן", "l3": "רכישת קרקע בשלב זה חוסכת עלויות משמעותיות של עשרות אחוזים משווי הדירה.", "saved": "✓ נחסך", "cond": "◐ בתנאים", "c1": "מע\"מ של 18%", "c2": "מס רכישה", "c2s": "חיסכון של מאות אלפי שקלים, בתשלום רק על מרכיב הקרקע", "c3": "רווח יזמי", "c3s": "עשרות אחוזים משווי הדירה", "c4": "היטל השבחה", "c4s": "חיסכון של מאות אלפי שקלים", "e4": "04 — מי אנחנו", "l4": "אנחנו קבוצת שניידר נדל\"ן, עם 30 שנות ניסיון בנדל\"ן ובנייה בהרצליה. אנחנו חברת הניהול של הפרויקט, ומלווים אותו ליווי מקצועי מלא.", "fEye": "הליווי המשפטי", "fH": "משרד עורכי הדין פירון", "fTx": "את הקבוצה מלווה משפטית משרד עורכי הדין פירון, מהמובילים בישראל. בין חברי המשרד יש גם רוכשים בקבוצה עצמה, כמו כל שותף אחר, והכספים מוחזקים בנאמנות עד לרישום הזכויות בטאבו.", "fLink": "לאתר משרד פירון ↗", "ch1": "הסכם שיתוף, לא קבוצת רכישה", "ch2": "כל השותפים תחת אותם תנאים", "fullLink": "למצגת המלאה, עם כל הפרטים והמקורות", "disc": "המידע כללי ואינו הצעה או התחייבות. הפרטים המלאים, הסייגים והמקורות מופיעים במצגת המלאה.", "wa": "וואטסאפ", "waMsg": "היי, ראיתי את מצגת חוף התכלת ואשמח לתאם פגישה"}, "en": {"meet": "Book a meeting", "meetS": "Meet", "sub": "Private land in Herzliya's new urban district, on the coastline.", "e1": "01 — The place", "h1": "Between the Sea and the City", "l1": "An open coastal strip between Herzliya Marina and the Tel Aviv boundary — among the most sought-after land in Israel.", "kEye": "Timeline · Herzliya Municipality", "kTx": "Building permits in the first complex around 2029, per the Herzliya Municipality", "kLink": "Municipality Q&A (Hebrew) ↗", "a1": "~2,000", "a1u": "dunams", "a1k": "Plan area", "a2": "~14,100", "a2u": "units", "a2k": "Planned housing units", "e2": "02 — Why now", "h2a": "The plan is approved.", "h2b": "The State is funding development.", "l2": "The plan is approved, the agreement with the State is signed, and the Green Line is on its way.", "w1": "Approved", "w1k": "The \"Blue Shores\" outline plan", "w2": "~₪6", "w2u": "billion", "w2k": "Agreement between the State and the Herzliya Municipality", "w3k": "The Green Line at the center of the district — planned operation", "e3": "03 — The advantage", "h3a": "Buy land,", "h3b": "not a developer's apartment", "l3": "Buying land at this stage avoids significant costs — tens of percent of the apartment's value.", "saved": "✓ Saved", "cond": "◐ Conditional", "c1": "18% VAT", "c2": "Purchase tax", "c2s": "Hundreds of thousands of shekels saved — paid on the land component only", "c3": "Developer profit", "c3s": "Tens of percent of the apartment's value", "c4": "Betterment levy", "c4s": "Hundreds of thousands of shekels saved", "e4": "04 — Who we are", "l4": "We are Schneider Real Estate Group, with 30 years of experience in real estate and construction in Herzliya. We are the project's management company and support it professionally throughout.", "fEye": "Legal counsel", "fH": "Firon Law Firm", "fTx": "The group is advised by Firon, one of Israel's leading law firms. Members of the firm are themselves buyers in the group — just like any other partner — and funds are held in trust until the rights are registered in the Land Registry (Tabu).", "fLink": "Firon website ↗", "ch1": "A sharing agreement — not a purchase group", "ch2": "All partners on identical terms", "fullLink": "See the full presentation, with all details and sources", "disc": "This information is general and is not an offer or a commitment. Full details, caveats and sources appear in the full presentation.", "wa": "WhatsApp", "waMsg": "Hi, I saw the Blue Shores presentation and would like to schedule a meeting"}, "fr": {"meet": "Prendre rendez-vous", "meetS": "RDV", "sub": "Un terrain privé dans le nouveau quartier urbain d'Herzliya, en bord de mer.", "e1": "01 — Le lieu", "h1": "Entre mer et ville", "l1": "Une bande côtière ouverte entre la marina d'Herzliya et la limite de Tel-Aviv — parmi les terrains les plus recherchés d'Israël.", "kEye": "Calendrier · Municipalité d'Herzliya", "kTx": "Permis de construire dans le premier secteur vers 2029, selon la municipalité d'Herzliya", "kLink": "Questions-réponses de la municipalité (hébreu) ↗", "a1": "~2 000", "a1u": "dounams", "a1k": "Surface du plan", "a2": "~14 100", "a2u": "logements", "a2k": "Logements prévus", "e2": "02 — Pourquoi maintenant", "h2a": "Le plan est approuvé.", "h2b": "L'État finance l'aménagement.", "l2": "Le plan est approuvé, l'accord avec l'État est signé et la Ligne verte arrive.", "w1": "Approuvé", "w1k": "Le plan directeur « Rivages d'Azur »", "w2": "~6", "w2u": "milliards ₪", "w2k": "Accord entre l'État et la municipalité d'Herzliya", "w3k": "La Ligne verte au cœur du secteur — mise en service prévue", "e3": "03 — L'avantage", "h3a": "Acheter le terrain,", "h3b": "pas un appartement au promoteur", "l3": "Acheter le terrain à ce stade évite des coûts considérables — des dizaines de pour cent de la valeur du logement.", "saved": "✓ Économisé", "cond": "◐ Sous conditions", "c1": "TVA de 18 %", "c2": "Droits de mutation", "c2s": "Des centaines de milliers de shekels économisés — payés uniquement sur la part du terrain", "c3": "Marge du promoteur", "c3s": "Des dizaines de pour cent de la valeur du logement", "c4": "Taxe de plus-value", "c4s": "Des centaines de milliers de shekels économisés", "e4": "04 — Qui sommes-nous", "l4": "Nous sommes le Groupe Schneider Immobilier, fort de 30 ans d'expérience dans l'immobilier et la construction à Herzliya. Nous sommes la société de gestion du projet et l'accompagnons de bout en bout.", "fEye": "Conseil juridique", "fH": "Cabinet d'avocats Firon", "fTx": "Le groupe est accompagné par Firon, l'un des principaux cabinets d'avocats d'Israël. Des membres du cabinet sont eux-mêmes acquéreurs au sein du groupe — comme tout autre associé — et les fonds sont détenus en fiducie jusqu'à l'inscription des droits au registre foncier (Tabu).", "fLink": "Site du cabinet Firon ↗", "ch1": "Un accord de copropriété — pas un groupe d'achat", "ch2": "Tous les associés aux mêmes conditions", "fullLink": "Voir la présentation complète, avec tous les détails et les sources", "disc": "Ces informations sont générales et ne constituent ni une offre ni un engagement. Les détails complets, les réserves et les sources figurent dans la présentation complète.", "wa": "WhatsApp", "waMsg": "Bonjour, j'ai vu la présentation Rivages d'Azur et je souhaiterais fixer un rendez-vous"}, "es": {"meet": "Agendar una reunión", "meetS": "Reunión", "sub": "Suelo privado en el nuevo distrito urbano de Herzliya, frente al mar.", "e1": "01 — El lugar", "h1": "Entre el mar y la ciudad", "l1": "Una franja costera abierta entre la marina de Herzliya y el límite de Tel Aviv — entre los suelos más codiciados de Israel.", "kEye": "Calendario · Municipalidad de Herzliya", "kTx": "Permisos de construcción en el primer sector hacia 2029, según la Municipalidad de Herzliya", "kLink": "Preguntas y respuestas de la municipalidad (hebreo) ↗", "a1": "~2.000", "a1u": "dunams", "a1k": "Superficie del plan", "a2": "~14.100", "a2u": "viviendas", "a2k": "Viviendas previstas", "e2": "02 — Por qué ahora", "h2a": "El plan está aprobado.", "h2b": "El Estado financia el desarrollo.", "l2": "El plan está aprobado, el acuerdo con el Estado está firmado y la Línea Verde está en camino.", "w1": "Aprobado", "w1k": "El plan maestro «Costa Azul»", "w2": "~₪6", "w2u": "mil millones", "w2k": "Acuerdo entre el Estado y la Municipalidad de Herzliya", "w3k": "La Línea Verde en el centro del sector — operación prevista", "e3": "03 — La ventaja", "h3a": "Comprar suelo,", "h3b": "no una vivienda al promotor", "l3": "Comprar el suelo en esta etapa evita costes considerables — decenas de puntos porcentuales del valor de la vivienda.", "saved": "✓ Ahorrado", "cond": "◐ Con condiciones", "c1": "IVA del 18%", "c2": "Impuesto de compra", "c2s": "Cientos de miles de shekels de ahorro — se paga solo sobre el componente del suelo", "c3": "Margen del promotor", "c3s": "Decenas de puntos porcentuales del valor de la vivienda", "c4": "Impuesto de plusvalía", "c4s": "Cientos de miles de shekels de ahorro", "e4": "04 — Quiénes somos", "l4": "Somos el Grupo Schneider Bienes Raíces, con 30 años de experiencia en inmobiliaria y construcción en Herzliya. Somos la sociedad gestora del proyecto y lo acompañamos profesionalmente de principio a fin.", "fEye": "Asesoría legal", "fH": "Bufete Firon", "fTx": "El grupo cuenta con el asesoramiento de Firon, uno de los principales bufetes de Israel. Miembros del bufete son también compradores en el grupo — como cualquier otro socio — y los fondos se mantienen en fideicomiso hasta la inscripción de los derechos en el Registro de la Propiedad (Tabu).", "fLink": "Sitio web de Firon ↗", "ch1": "Un acuerdo de copropiedad — no un grupo de compra", "ch2": "Todos los socios en las mismas condiciones", "fullLink": "Ver la presentación completa, con todos los detalles y las fuentes", "disc": "Esta información es general y no constituye una oferta ni un compromiso. Los detalles completos, las salvedades y las fuentes figuran en la presentación completa.", "wa": "WhatsApp", "waMsg": "Hola, vi la presentación de Costa Azul y me gustaría agendar una reunión"}};
 const SHORT_KEEP = { '03': ['status', 'morph', 'chips'], '02': ['stats', 'chips'], '05': ['trend', 'note'], '06': ['ul'], '07': ['stats'], '08': ['stats', 'map'] };
 const AR = { 'render-park': '2.21/1', 'lrail': '1.82/1', 'land': '1.64/1', 'map': '2.25/1' };
 const INK = '#12233F', BLUE = '#0B6FA4', MUTED = '#55647A';
@@ -455,7 +546,7 @@ class Component extends DCLogic {
   }
   componentDidUpdate() {
     if (this._lastLang !== this.state.lang) { this.syncDoc(); this.gateHover(); this._lastLang = this.state.lang; }
-    if (this._lastMode !== this.state.mode) { this.gateHover(); this._lastMode = this.state.mode; }
+    if (this._lastMode !== this.state.mode) { this.gateHover(); if (this.revealObs) this.revealObs.disconnect(); if (this.spyObs) this.spyObs.disconnect(); this.observe(); this._lastMode = this.state.mode; }
   }
 
   syncDoc() {
@@ -557,7 +648,7 @@ class Component extends DCLogic {
     else if (b.t === 'ul') { o.isUl = true; o.items = (b.items || []).map((it) => ({ parts: this.parts(it) })); }
     else if (b.t === 'stats') {
       o.isStats = true;
-      o.items = (b.items || []).map((st) => ({ v: this.tx(st.v), u: st.u ? this.tx(st.u) : '', k: this.tx(st.k) }));
+      o.items = (b.items || []).map((st) => { const v = this.tx(st.v); return { v, vdir: /[\u0590-\u05FF]/.test(String(v)) ? 'rtl' : 'ltr', u: st.u ? this.tx(st.u) : '', k: this.tx(st.k) }; });
     }
     else if (b.t === 'chips') {
       o.isChips = true;
@@ -600,7 +691,9 @@ class Component extends DCLogic {
   build() {
     const lang = this.state.lang, short = this.state.mode === 'short';
     let n = 0;
-    return this.ordered().map((raw) => {
+    const waMsg = encodeURIComponent((SH[lang] || SH.en).waMsg);
+    if (short) { const s03 = this.ordered().filter((x) => x.label === '03')[0]; this._morph = ((s03 && s03.blocks) || []).filter((b) => b.t === 'morph')[0] || null; }
+    return this.ordered().filter((raw) => !short || raw.type === 'closing').map((raw) => {
       const s = { label: raw.label, id: 'sec-' + raw.label };
       if (raw.type === 'cover') {
         s.isCover = true;
@@ -616,7 +709,7 @@ class Component extends DCLogic {
       if (raw.type === 'sources') { s.isSources = true; return s; }
       if (raw.type === 'closing') {
         s.isClosing = true; s.siteLabel = this.tx(raw.siteLabel);
-        s.contacts = (raw.contacts || []).map((c) => ({ where: this.tx(c.where), name: this.tx(c.name), label: this.tx(c.label), href: 'tel:' + c.tel }));
+        s.contacts = (raw.contacts || []).map((c) => ({ where: this.tx(c.where), name: this.tx(c.name), label: this.tx(c.label), href: 'https://wa.me/' + String(c.tel).replace(/\D/g, '') + '?text=' + waMsg }));
         return s;
       }
       s.isContent = true;
@@ -662,6 +755,11 @@ class Component extends DCLogic {
       fsIcon: this.state.fsOn ? 'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 18 18%27 fill=%27none%27 stroke=%27%2312233F%27 stroke-width=%271.6%27 stroke-linecap=%27square%27%3E%3Cpath d=%27M6 1v5H1M12 1v5h5M6 17v-5H1M12 17v-5h5%27/%3E%3C/svg%3E")' : 'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 18 18%27 fill=%27none%27 stroke=%27%2312233F%27 stroke-width=%271.6%27 stroke-linecap=%27square%27%3E%3Cpath d=%27M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5%27/%3E%3C/svg%3E")',
       modeLabel: u.mode, langLabel: u.lang, navLabel: u.nav, scrollCue: u.cue,
       isShort: mode === 'short', isFull: mode === 'full',
+      switchMode: () => this.setMode(mode === 'short' ? 'full' : 'short'),
+      switchLabel: ({ he: ['למצגת המלאה', 'למצגת המקוצרת'], en: ['Full presentation', 'Short version'], fr: ['Version complète', 'Version courte'], es: ['Versión completa', 'Versión breve'] }[lang] || ['Full presentation', 'Short version'])[mode === 'short' ? 0 : 1],
+      shortList: mode === 'short' ? [Object.assign({}, SH[lang] || SH.en, (() => { const c = this.ordered().filter((x) => x.type === 'cover')[0] || {}; return { t1: this.tx(c.t1) + ' ' + this.tx(c.t2), t2: this.tx(c.t3) }; })())] : [],
+      meet: () => this.goSec('10'), meetLabel: (SH[lang] || SH.en).meet, meetShort: (SH[lang] || SH.en).meetS,
+      waLabel: (SH[lang] || SH.en).wa, fullLink: (SH[lang] || SH.en).fullLink, shortDisc: (SH[lang] || SH.en).disc,
       modes: [['short', u.short], ['full', u.full]].map((x) => ({
         label: x[1], pressed: mode === x[0] ? 'true' : 'false',
         bg: mode === x[0] ? INK : 'transparent', fg: mode === x[0] ? '#FFFFFF' : MUTED, pick: () => this.setMode(x[0])

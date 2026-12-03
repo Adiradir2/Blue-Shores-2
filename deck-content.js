@@ -18,7 +18,7 @@
     { h: L('חוף התכלת בהסכם — 14,100 יח"ד', 'Blue Shores in the agreement — 14,100 units'), d: L('עדכון מספרים · פארק מרכזי · מחלף רב המכר', 'Updated figures · central park · Rav-Mecher interchange'), u: "https://sdedov.co.il/%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%97%D7%AA%D7%9E%D7%94-%D7%A2%D7%9C-%D7%94%D7%A1%D7%9B%D7%9D-%D7%92%D7%92-%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%97%D7%95%D7%A3-%D7%94%D7%AA%D7%9B%D7%9C%D7%AA/" },
     { h: L('נת"ע — הקו הירוק', 'NTA — the Green Line'), d: L('39 ק"מ · 62 תחנות · הרצליה↔ת"א · מקטע דרומי 2028', '39 km · 62 stations · Herzliya↔TA · southern segment 2028'), u: "https://www.nta.co.il/light-rail/%D7%94%D7%A7%D7%95-%D7%94%D7%99%D7%A8%D7%95%D7%A7/", gov: true },
     { h: L('תת"ל/71/ג — תקנון (PDF)', 'NTP/71/C — regulations (PDF)'), d: L('תוכנית לאומית מאושרת · הקו הירוק מקטע צפוני', 'Approved national plan · Green Line northern segment'), u: "https://apps.land.gov.il/IturTabotData/takanonim/Artzi/9509574.pdf", gov: true },
-    { h: L('עיריית ת"א — רכבת קלה', 'Tel Aviv Municipality — light rail'), d: L('רשת מלאה ~2030 · נת"ע אחראית', 'Full network ~2030 · operated by NTA'), u: "https://www.tel-aviv.gov.il/Residents/Transportation/Pages/masstransporttrain.aspx", gov: true },
+    { h: L('עיריית ת"א — רכבת קלה', 'Tel Aviv Municipality — light rail'), d: L('רשת מלאה כ-2030 · נת"ע אחראית', 'Full network ~2030 · operated by NTA'), u: "https://www.tel-aviv.gov.il/Residents/Transportation/Pages/masstransporttrain.aspx", gov: true },
     { h: L('עיריית הרצליה — היטל השבחה', 'Herzliya Municipality — betterment levy'), d: L('עמוד רשמי + טפסים · תצהיר פטור 19(ג) · בירור חבות', 'Official page + forms · §19(c) exemption affidavit · liability check'), u: "http://handasa.herzliya.muni.il/Rishuy_bnia/Pages/hashbaha.aspx", gov: true },
     { h: L('עיריית הרצליה — תצהיר פטור מהיטל השבחה 19(ג)(1) (PDF)', 'Herzliya Municipality — §19(c)(1) betterment levy exemption affidavit (PDF)'), d: L('הטופס הרשמי לבקשת פטור עד 140 מ"ר', 'The official form to request the up-to-140 sqm exemption'), u: "https://handasa.herzliya.muni.il/wp-content/uploads/2023/09/%D7%AA%D7%A6%D7%94%D7%99%D7%A8-%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%A4%D7%98%D7%95%D7%A8-%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9D-%D7%94%D7%99%D7%98%D7%9C-%D7%94%D7%A9%D7%91%D7%97%D7%94-%D7%A1%D7%A2%D7%99%D7%A3-19-%D7%92-1.pdf", gov: true },
     { h: L('מנהל התכנון — הוראות התכנית הר/2200/א׳ (PDF)', 'Planning Administration — Har/2200/A plan provisions (PDF)'), d: L('תקנון התכנית המאושרת · 504-0396994', 'Approved plan statute · 504-0396994'), u: "https://apps.land.gov.il/IturTabotData/takanonim-h/telmer/5050234.pdf", gov: true },
@@ -30,7 +30,7 @@
   ];
 
   var DISC = L(
-    'כל הנתונים במצגת מגובים במקורות רשמיים (מנהל התכנון, רמ"י, עיריית הרצליה, נת"ע) או בסיקור תקשורתי מהימן. מגמת השווי מוצגת איכותית בלבד ואינה התחייבות; השווי הנוכחי מתעדכן לפי השוק. מספרי שווי מתוך השמאות אינם מוצגים ללקוח (הגבלת השמאי, תקן 22). גודל התוכנית ~2,000 דונם לפי המקור הרשמי והשמאות. היטל השבחה: שיעור ~50% (סעיף 3), פטור 140 מ"ר בתנאי מגורים 4 שנים (סעיף 19(ג)) — התוספת השלישית לחוק התכנון והבנייה, התשכ"ה־1965. הקרקע חקלאית ואינה זמינה לבנייה מיידית.',
+    'כל הנתונים במצגת מגובים במקורות רשמיים (מנהל התכנון, רמ"י, עיריית הרצליה, נת"ע) או בסיקור תקשורתי מהימן. מגמת השווי מוצגת איכותית בלבד ואינה התחייבות; השווי הנוכחי מתעדכן לפי השוק. מספרי שווי מתוך השמאות אינם מוצגים ללקוח (הגבלת השמאי, תקן 22). גודל התוכנית כ-2,000 דונם לפי המקור הרשמי והשמאות. היטל השבחה: שיעור כ-50% (סעיף 3), פטור 140 מ"ר בתנאי מגורים 4 שנים (סעיף 19(ג)) — התוספת השלישית לחוק התכנון והבנייה, התשכ"ה־1965. הקרקע חקלאית ואינה זמינה לבנייה מיידית.',
     'All figures are backed by official sources (Planning Administration, ILA, Herzliya Municipality, NTA) or credible media. Value trends are shown qualitatively only and are not a commitment; current value updates with the market. Appraisal value figures are not shown to clients (appraiser restriction, Standard 22). Plan size ~2,000 dunam per the official source and appraisal. Betterment levy: ~50% rate (§3), 140 sqm exemption subject to a 4-year residency condition (§19(c)) — Third Schedule to the Planning and Building Law, 1965. The land is agricultural and is not available for immediate construction.'
   );
 
@@ -65,7 +65,7 @@
           { x: L('מנכ"לים ואנשי עסקים', 'CEOs & businesspeople') },
           { x: L('אינטרס משותף לתוצר איכותי', 'Shared interest in a quality outcome') }
         ] },
-        { t: 'p', x: L('קבוצת שניידר נדל"ן, בבעלות ג׳קי שניידר, קבלן ויזם ותיק בהרצליה, מביאה עמה ניסיון של כ־30 שנה בנדל"ן בהרצליה — לרבות הקמת <b>שכונת האירוסים</b> ו<b>שכונת הזמר העברי</b> בעיר, שהושלמו בהצלחה. הקבוצה משמשת כ<b>חברת הניהול</b> ומלווה את התהליך ליווי מקצועי מלא — מהרכישה ועד רישום הזכויות.', 'Schneider Real Estate Group, owned by Jacky Schneider, a veteran Herzliya contractor and developer, brings roughly 30 years of experience in real estate in Herzliya — including the successful development of the <b>Irisim</b> and <b>Zemer Ha\'Ivri</b> neighborhoods. The group serves as the <b>management company</b> and provides full professional support throughout the process — from purchase to registration of rights.') }
+        { t: 'p', x: L('קבוצת שניידר נדל"ן, בבעלות ג׳קי שניידר, קבלן ויזם ותיק בהרצליה, מביאה עמה ניסיון של כ-30 שנה בנדל"ן בהרצליה — לרבות הקמת <b>שכונת האירוסים</b> ו<b>שכונת הזמר העברי</b> בעיר, שהושלמו בהצלחה. הקבוצה משמשת כ<b>חברת הניהול</b> ומלווה את התהליך ליווי מקצועי מלא — מהרכישה ועד רישום הזכויות.', 'Schneider Real Estate Group, owned by Jacky Schneider, a veteran Herzliya contractor and developer, brings roughly 30 years of experience in real estate in Herzliya — including the successful development of the <b>Irisim</b> and <b>Zemer Ha\'Ivri</b> neighborhoods. The group serves as the <b>management company</b> and provides full professional support throughout the process — from purchase to registration of rights.') }
       ],
       srclabel: L('אתר הקבוצה:', 'The group\'s website:'),
       srcs: [{ t: L('אתר קבוצת שניידר נדל"ן', 'Schneider Real Estate Group site'), u: 'https://schgroup.co.il' }]
@@ -92,17 +92,17 @@
             { src: 'assets/land.jpg', tag: L('היום', 'Today'), cap: L('מבט מדרום · המרינה והעיר ברקע. רצועת הקרקע הפתוחה בין הים לכביש 2.', 'View from the south · the marina and the city in the background. The open strip of land between the sea and Route 2.') },
             { src: 'assets/map.jpg', tag: L('התוכנית המאושרת', 'The approved plan'), cap: L('תוכנית המתאר הר/2200/א׳ — מסומנים: המרינה, מחלף הרב מכר, הפארק החופי וגבול תל אביב.', 'Master plan Har/2200/A — marked: the marina, Rav-Mecher interchange, coastal park and the Tel Aviv boundary.') },
             { src: 'assets/kaiser-render.jpg', tag: L('הדמיה', 'Rendering'), cap: L('הדמיית הרובע במבט מדרום — בלוקים עירוניים, שדרות ירוקות והפארק החופי לאורך הים.', 'Rendering of the district from the south — urban blocks, green boulevards and the coastal park along the sea.') },
-            { src: 'assets/kaiser-landuse.jpg', tag: L('ייעודי קרקע', 'Land uses'), cap: L('פריסת השימושים — מגורים, תעסוקה, מסחר ומבני ציבור, לצד כ־700 דונם של פארק חופי.', 'Distribution of uses — residential, employment, commerce and public buildings, alongside about 700 dunams of coastal park.') },
+            { src: 'assets/kaiser-landuse.jpg', tag: L('ייעודי קרקע', 'Land uses'), cap: L('פריסת השימושים — מגורים, תעסוקה, מסחר ומבני ציבור, לצד כ-700 דונם של פארק חופי.', 'Distribution of uses — residential, employment, commerce and public buildings, alongside about 700 dunams of coastal park.') },
             { src: 'assets/kaiser-green.jpg', tag: L('מערך ירוק', 'Green network'), cap: L('המערך הירוק — מסדרונות אקולוגיים המחברים את העיר לפארק החופי ולים.', 'The green network — ecological corridors linking the city to the coastal park and the sea.') },
             { src: 'assets/kaiser-transport.jpg', tag: L('תנועה ותחבורה', 'Transport'), cap: L('מערך התנועה — הקו הירוק, דרך הים, מחלף הרב מכר והחיבורים לאזור התעסוקה ולרמת השרון.', 'The movement network — the Green Line, Sea Road, the Rav-Mecher interchange and links to the employment zone and Ramat HaSharon.') }
           ],
           credit: L('תמונות: קייזר אדריכלים עבור עיריית הרצליה', 'Images: Kaiser Architects for the Herzliya Municipality') },
         { t: 'chips', items: [
-          { x: L('~2,000 דונם', '~2,000 dunam'), tone: 'gold' },
-          { x: L('~10% משטח הרצליה', '~10% of Herzliya') },
-          { x: L('~14,100 יח"ד', '~14,100 units') },
-          { x: L('~463 אלף מ"ר תעסוקה ומסחר', '~463K sqm employment & commerce') },
-          { x: L('פארק עירוני ~700 דונם', '~700-dunam urban park') }
+          { x: L('כ-2,000 דונם', '~2,000 dunam'), tone: 'gold' },
+          { x: L('כ-10% משטח הרצליה', '~10% of Herzliya') },
+          { x: L('כ-14,100 יח"ד', '~14,100 units') },
+          { x: L('כ-463 אלף מ"ר תעסוקה ומסחר', '~463K sqm employment & commerce') },
+          { x: L('פארק עירוני כ-700 דונם', '~700-dunam urban park') }
         ] },
         { t: 'two', a: K2, b: K3, cap: L('הדמיות: קייזר אדריכלים ומתכנני ערים · עבור עיריית הרצליה', 'Renderings: Kaiser Architects & Urban Planners · for the Herzliya Municipality') }
       ],
@@ -146,7 +146,7 @@
       h: L('רכישת זכויות בקרקע', 'Acquiring Land Rights'),
       lead: L('מטר קרקע → זכויות בנייה. השקעה בקרקע פרטית עם פוטנציאל מימוש עתידי.', 'A sqm of land → building rights. An investment in private land with future realization potential.'),
       blocks: [
-        { t: 'trend', x: L('מטר קרקע = כ־1.5 מ"ר זכויות בנייה (לפי דו"ח שמאי תקן 22)', '1 sqm of land = ~1.5 sqm of building rights (per Appraisal Standard 22)') },
+        { t: 'trend', x: L('מטר קרקע = כ-1.5 מ"ר זכויות בנייה (לפי דו"ח שמאי תקן 22)', '1 sqm of land = ~1.5 sqm of building rights (per Appraisal Standard 22)') },
         { t: 'ul', items: [
           L('גוש וחלקה זמניים עד לפרצלציה, ולאחריה — <b>מגרש תמורה</b> במסגרת איחוד וחלוקה.', 'Temporary block and parcel until parcellation, after which — a <b>replacement plot</b> via consolidation and division.'),
           L('רוכשים זכויות בקרקע, אשר בהמשך ייתרגמו לזכויות בנייה.', 'You acquire land rights, which later translate into building rights.'),
@@ -168,20 +168,20 @@
             ex: {
               label: L('דוגמה להמחשה', 'Illustrative example'),
               land: L('83 מ"ר קרקע', '83 sqm of land'), landV: L('1.2 מיליון ₪', '₪1.2M'),
-              apt: L('דירה של כ־120 מ"ר', 'An apartment of ~120 sqm'), aptV: L('6.5 מיליון ₪', '₪6.5M'),
+              apt: L('דירה של כ-120 מ"ר', 'An apartment of ~120 sqm'), aptV: L('6.5 מיליון ₪', '₪6.5M'),
               mid: L('אותן זכויות', 'the same rights')
             },
             rows: [
               { k: L('מע"מ 18%', 'VAT 18%'), aL: L('קבלן', 'From a developer'), bL: L('חוף התכלת', 'Blue Shores'), bv2: L('אין על הקרקע', 'None on the land'),
-                av: L('~990 אלף ₪', '~₪990K'), a: L('כלול במחיר הדירה (18% מתוך 6.5 מיליון ₪ כולל מע"מ)', 'Included in the apartment price (18% within ₪6.5M incl. VAT)'),
+                av: L('כ-990 אלף ₪', '~₪990K'), a: L('כלול במחיר הדירה (18% מתוך 6.5 מיליון ₪ כולל מע"מ)', 'Included in the apartment price (18% within ₪6.5M incl. VAT)'),
                 bv: L('אין מע"מ על הקרקע', 'No VAT on the land'), b: L('אין מע"מ על הקרקע ועל רווח היזם — מע"מ חל רק על שירותי הבנייה', 'No VAT on the land or on a developer margin — VAT applies only to construction services'), st: 'saved' },
               { k: L('מס רכישה 6%', 'Purchase tax 6%'), aL: L('קבלן · משווי הדירה', 'Developer · on the apartment'), bL: L('חוף התכלת · מעלות רכישת הקרקע', 'Blue Shores · on the land cost'),
-                av: L('~390 אלף ₪', '~₪390K'), a: L('6% משווי הדירה הגמורה (6.5 מיליון ₪)', '6% of the finished apartment\'s value (₪6.5M)'),
-                bv: L('~68 אלף ₪', '~₪68K'), b: L('6% על עלות רכישת הקרקע (מחיר הקרקע + עמלת שיווק + שכ"ט עו"ד) — חיסכון של כ־322 אלף ₪', '6% of the land acquisition cost (land price + marketing fee + legal fee) — a saving of ~₪322K'), st: 'saved' },
+                av: L('כ-390 אלף ₪', '~₪390K'), a: L('6% משווי הדירה הגמורה (6.5 מיליון ₪)', '6% of the finished apartment\'s value (₪6.5M)'),
+                bv: L('כ-68 אלף ₪', '~₪68K'), b: L('6% על עלות רכישת הקרקע (מחיר הקרקע + עמלת שיווק + שכ"ט עו"ד) — חיסכון של כ-322 אלף ₪', '6% of the land acquisition cost (land price + marketing fee + legal fee) — a saving of ~₪322K'), st: 'saved' },
               { k: L('רווח יזמי', 'Developer profit'), aL: L('קבלן · יזמות 18%', 'Developer · 18% margin'), bL: L('חוף התכלת · הקבוצה היא היזם', 'Blue Shores · the group is the developer'),
-                av: L('~840 אלף ₪', '~₪840K'), a: L('מגולם במחיר הדירה — לפי רווח יזמי של 18%', 'Built into the apartment price — based on an 18% developer margin'),
+                av: L('כ-840 אלף ₪', '~₪840K'), a: L('מגולם במחיר הדירה — לפי רווח יזמי של 18%', 'Built into the apartment price — based on an 18% developer margin'),
                 bv: L('0 ₪', '₪0'), b: L('נחסך — חברי הקבוצה הם היזם', 'Saved — the group members act as the developer'), st: 'saved' },
-              { k: L('היטל השבחה', 'Betterment levy'), aL: L('קבלן · מגולם במחיר', 'Developer · priced in'), av: L('~400–600 אלף ₪', '~₪400–600K'), bL: L('חוף התכלת · מגורים 4 שנים', 'Blue Shores · live there 4 years'), bv2: L('פטור עד 140 מ"ר', 'Exempt up to 140 sqm'),
+              { k: L('היטל השבחה', 'Betterment levy'), aL: L('קבלן · מגולם במחיר', 'Developer · priced in'), av: L('כ-400–600 אלף ₪', '~₪400–600K'), bL: L('חוף התכלת · מגורים 4 שנים', 'Blue Shores · live there 4 years'), bv2: L('פטור עד 140 מ"ר', 'Exempt up to 140 sqm'),
                 a: L('משולם ע"י היזם ומגולם במחיר', 'Paid by the developer and priced in'),
                 b: L('פטור עד 140 מ"ר לדירה שבעליה גרים בה 4 שנים · משקיע שאינו מתגורר חייב בהיטל מלא', 'Exempt up to 140 sqm for an owner who lives in the apartment for 4 years · a non-resident investor pays the full levy'), st: 'cond', u: 'https://www.gov.il/he/pages/bidguide?chapterIndex=8', ul: L('לנוסח החוק והתנאים ↗', 'Statute & conditions ↗') }
             ],
@@ -217,15 +217,15 @@
       lead: L('הסכם גג נחתם ב־24.11.2025 בין המדינה (רמ"י, האוצר, השיכון) לעיריית הרצליה.', 'An agreement was signed on 24.11.2025 between the State (ILA, Finance, Housing) and the Herzliya Municipality.'),
       blocks: [
         { t: 'stats', items: [
-          { v: L('~6', '~6'), u: L('מיליארד ₪', 'billion ₪'), k: L('היקף ההסכם', 'total agreement'), gold: true },
+          { v: L('כ-6', '~6'), u: L('מיליארד ₪', 'billion ₪'), k: L('היקף ההסכם', 'total agreement'), gold: true },
           { v: L('2026–2032', '2026–2032'), ltr: true, k: L('תקופת הביצוע', 'execution period') },
-          { v: L('~14,100', '~14,100'), u: L('יח"ד', 'units'), k: L('חוף התכלת — עוגן ההסכם', 'Blue Shores — the anchor') }
+          { v: L('כ-14,100', '~14,100'), u: L('יח"ד', 'units'), k: L('חוף התכלת — עוגן ההסכם', 'Blue Shores — the anchor') }
         ] },
         { t: 'ul', items: [
           L('מעל <b>5.5 מיליארד ₪</b> מיועדים לתשתיות, תחבורה, חוף הים ושטחים ירוקים בעיר.', 'Over <b>₪5.5 billion</b> earmarked for infrastructure, transport, the seafront and green spaces in the city.'),
-          L('כ־<b>200 מיליון ₪</b> ייעודיים לפארק המרכזי בחוף התכלת.', 'About <b>₪200 million</b> dedicated to the central park at Blue Shores.'),
-          L('כ־<b>חצי מיליארד ₪</b> למחלף רב המכר — שער תחבורתי למתחמים החדשים.', 'About <b>half a billion ₪</b> for the Rav-Mecher interchange — a transport gateway to the new complexes.'),
-          L('במסגרת ההסכם עודכן חוף התכלת ל־<b>~14,100 יח"ד</b> ו־<b>~463 אלף מ"ר</b> תעסוקה ומסחר.', 'Under the agreement, Blue Shores was updated to <b>~14,100 units</b> and <b>~463K sqm</b> of employment and commerce.'),
+          L('כ-<b>200 מיליון ₪</b> ייעודיים לפארק המרכזי בחוף התכלת.', 'About <b>₪200 million</b> dedicated to the central park at Blue Shores.'),
+          L('כ-<b>חצי מיליארד ₪</b> למחלף רב המכר — שער תחבורתי למתחמים החדשים.', 'About <b>half a billion ₪</b> for the Rav-Mecher interchange — a transport gateway to the new complexes.'),
+          L('במסגרת ההסכם עודכן חוף התכלת ל־<b>כ-14,100 יח"ד</b> ו־<b>כ-463 אלף מ"ר</b> תעסוקה ומסחר.', 'Under the agreement, Blue Shores was updated to <b>~14,100 units</b> and <b>~463K sqm</b> of employment and commerce.'),
           L('חוף התכלת מוגדר על ידי העירייה כפרויקט <b>בראש סדר העדיפויות</b>.', 'Blue Shores is defined by the municipality as a <b>top-priority</b> project.')
         ] },
         { t: 'p', x: L('משמעות ההסכם: המדינה נוטלת על עצמה את מימון הפיתוח והתשתיות מראש. מנגנון זה מאיץ את קצב ההתקדמות, וקרקע פרטית בתחום התכנית נהנית ממנו במישרין.', 'What the agreement means: the State takes on the funding of development and infrastructure up front. This mechanism accelerates progress, and private land within the plan benefits from it directly.') }
